@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="uni-title">
+  <title id="uni-title">Uni — талисман DataPeople</title>
+  <defs>
+    <linearGradient id="uniBody" x1="30" y1="15" x2="95" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF8AC4"/>
+      <stop offset="1" stop-color="#FF1493"/>
+    </linearGradient>
+    <linearGradient id="uniHorn" x1="68" y1="6" x2="80" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFE9B8"/>
+      <stop offset="1" stop-color="#FFC157"/>
+    </linearGradient>
+    <clipPath id="uniBadgeClip">
+      <circle cx="60" cy="60" r="58"/>
+    </clipPath>
+  </defs>
+
+  <!-- badge, echoes the DataPeople logo mark language -->
+  <circle cx="60" cy="60" r="58" fill="#FFE4F0"/>
+  <circle cx="60" cy="60" r="57" fill="none" stroke="#FF1493" stroke-opacity="0.12" stroke-width="2"/>
+
+  <g clip-path="url(#uniBadgeClip)">
+    <!-- mane, brand pink family only, tucked behind the head into the shoulders -->
+    <path d="M46 30 C34 40 30 58 36 82 C38 92 44 100 52 106" stroke="#FF1493" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M52 27 C41 38 38 56 44 80 C46 90 51 98 58 104" stroke="#FF8AC4" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M58 25 C48 36 46 54 51 76 C53 86 57 94 63 100" stroke="#FFC9DE" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+    <!-- shoulders / chest, extends past the badge edge so the circle crops it cleanly -->
+    <path d="M14 150 C14 100 34 78 60 78 C86 78 106 100 106 150 Z" fill="url(#uniBody)"/>
+
+    <!-- head: cranium + snout as two overlapping ellipses, seamless under the shared gradient -->
+    <ellipse cx="53" cy="40" rx="18" ry="17" fill="url(#uniBody)"/>
+    <ellipse cx="78" cy="53" rx="13.5" ry="10.5" fill="url(#uniBody)" transform="rotate(20 78 53)"/>
+
+    <!-- ear -->
+    <path d="M42 27 C39 20 42 14 48 12 C48 18 48 24 50 29 Z" fill="url(#uniBody)"/>
+
+    <!-- horn -->
+    <path d="M54 31 L60 4 L66 31 Z" fill="url(#uniHorn)"/>
+    <path d="M57 23 L60 10 L63 23 Z" fill="#FFF6E3" opacity="0.75"/>
+
+    <!-- face: quiet expression, no wide grin, reads calm/professional -->
+    <path d="M60 38 C63 35 68 35 70 38" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="88" cy="57" r="1.6" fill="#4A4A4A" opacity="0.7"/>
+    <circle cx="70" cy="48" r="4" fill="#FF1493" opacity="0.1"/>
+  </g>
+
+  <!-- single restrained sparkle, outside the clip so it floats near the horn -->
+  <path d="M97 28 L98.6 32.4 L103 34 L98.6 35.6 L97 40 L95.4 35.6 L91 34 L95.4 32.4 Z" fill="#FF8AC4" opacity="0.65"/>
+</svg>
